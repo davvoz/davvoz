@@ -45,7 +45,7 @@
         <animate attributeName="width" values="0;440" dur="8s" repeatCount="indefinite"/>
       </rect>
       <text x="0" y="56" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#7d8590">2017</text>
-      <text x="440" y="56" text-anchor="end" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#7d8590">2026</text>
+      <text x="440" y="56" text-anchor="end" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#7d8590">2027</text>
     </g>
 
     <rect x="24" y="80" width="276" height="36" rx="6" fill="#ff7849"/>
